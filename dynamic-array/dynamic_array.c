@@ -58,6 +58,7 @@ int set(DynamicArray*arr, int i, int value) {
     return 1;
 
 }
+
 void push_back(DynamicArray*arr, int value) {
     if (arr->size == arr->capacity) {
         arr->capacity *= 2;
@@ -83,8 +84,9 @@ void removee(DynamicArray *arr, int i) {
     }
     arr->size--;
 }
+
 int pop_back(DynamicArray* arr) {
-    
+
     if (arr->size == 0) {
         printf("Array is empty\n");
         return -1;
