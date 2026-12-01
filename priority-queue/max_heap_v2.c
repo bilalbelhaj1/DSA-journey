@@ -100,6 +100,7 @@ void insert(MaxHeap* heap, int value) {
     siftUp(heap, heap->size-1);
 }
 
+
 int peek(MaxHeap* heap) {
     if (isEmpty(heap)) {
         printf("Heap is empty\n");
